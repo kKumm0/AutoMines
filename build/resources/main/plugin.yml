@@ -1,0 +1,14 @@
+name: AutoMines
+version: '1.0.1'
+main: ru.example.automines.AutoMines
+api-version: '1.21'
+softdepend: [WorldGuard, WorldEdit]
+commands:
+  minewand:
+    description: Выдать кирку для выделения территории автошахты
+    usage: /minewand
+    permission: automines.admin
+  automine:
+    description: Создание и управление автошахтами
+    usage: /automine <new|edit|reset|delete|list> [name]
+    permission: automines.admin
